@@ -58,6 +58,28 @@
 ### 머신러닝 컨닝페이퍼
 <img src="http://scikit-learn.org/stable/_static/ml_map.png" width=600>
 
+
+### 키워드
+* 기계학습(Machine Learning)
+  * 데이터에서 의미있는 패턴을 찾아내는 알고리즘을 의미하며, 이 알고리즘들은 정보검색이나 데이터 마이닝에서 사용될 수 있음
+
+* 정보검색(Information Retrieval)
+  * 정보의 집합에서 원하는 정보를 뽑아내는 기술을 의미하며, 여러 정의가 있으나 데이터의 일부분을 빠르게 찾아내는 기술을 의미
+ 
+* 데이터 마이닝(Data Mining)
+  * 데이터 내부에 숨겨진 것을 찾아내는 기술을 의미
+ 
+* 선형회귀법(Linear Regression)
+* 매트릭스 처리(Matrix Manipulation)
+* 선형 대수(Linear Algebra)
+* 최적화(Optimization)
+* 군집화(Clustering)
+* 공간 연산(Spatial Operations)
+* 고속 푸리에 변환(Fast Fourier Transform)
+* 분류(Classification)
+* 지도학습(Supervised Learning)
+* 비지도학습(Unsupervised Learning)
+
  
 ### By Python
 * Scikit Learn
