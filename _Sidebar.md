@@ -86,5 +86,4 @@
 * [[Proxy]]
 * [[Scheduler]]
 * [[Tools]]
-* [[UI Toolkit]]
 * [[Web Server]]
