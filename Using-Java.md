@@ -78,3 +78,4 @@
 * Lombok
 * Model mapper
 * Object mapper
+* gs-collection
