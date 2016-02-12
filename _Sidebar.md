@@ -75,6 +75,7 @@
   * [[Rust]]
   * [[Scala]]
   * [[Erlang]]
+  * [[Elixir]]
   * [[Clojure]]
   * [[Kotlin]]
   * [[Swift]]
