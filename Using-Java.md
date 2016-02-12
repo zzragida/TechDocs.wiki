@@ -1,4 +1,5 @@
 ### Reference
+* https://docs.oracle.com/javase/8/docs/
 * http://www.infoq.com/articles/boot-microservices
 * Spring : https://spring.io/
 * Maven Repository : http://mvnrepository.com/
@@ -20,12 +21,6 @@
 * 자주쓰이는 이노테이션 : http://noritersand.tistory.com/156
 * Eclipse의 Maven plugin으로 Tomcat에 WAR 배포하기 :http://jjorae.com/posts/778
 * Maven Tomcat Plugin - Maven 2 Tomcat Plugin :http://mojo.codehaus.org/tomcat-maven-plugin/deployment.html
-* Apache Subversion Binary Packages[다운로드 장소] :http://subversion.apache.org/packages.html
-* SVN 서버 설치 및 거북이(Tortoise) SVN 설치하기 :http://gmprog.tistory.com/17
-* SVN 서버 설치 및 셋팅방법 : http://sjs0270.tistory.com/
-* TortoiseSVN 레퍼런스 :http://tortoisesvn.net/do…/nightly/TortoiseSVN_en/index.html
-* SVN을 효율적으로 사용하기 위한 여러 기능 : http://www.imc.co.kr/1366
-* sts(spring tool suite) 에 svn 설치 : http://firstboos.tistory.com/…/stsspring-tool-suite-%EC%97%…
 
 
 ### Features
@@ -56,7 +51,8 @@
   * make jar
 4. Versioning new docker image
 5. Deploy new docker image
- 
+
+
 ### Useful
 * Java 7, 8 new features
   * NIO2
@@ -74,6 +70,8 @@
 * Spring Core
 * Spring Security
 * Spring JPA
+  * Embedded Mongodb
+  * Embedded Redis
 * Spring MVC
 * Lombok
 * Model mapper
