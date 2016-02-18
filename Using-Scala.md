@@ -5,16 +5,21 @@
 * http://akka.io/
 
 
+### Note
+
+
 ### Features
 * Scalable
-* Docker supported
+* Funational
 
 
 ### Development Tools
 * Eclipse with Scala plugin
 * Intellij with Scala plugin
+* vim
+
  
-### Development Process
+### Development Environment
 1. Setting IDE toolsStart RESTful service with Spray
   * Spring Tool Suite with scala plugin
   * Intellij Community Edition (In Company Free?) with scala plugin
@@ -25,7 +30,29 @@
 6. Deploy new docker image
 
 
-### Useful
+### Framework
 * Akka
 * Spray REST/HTTP framework
 * Play2
+
+
+### Libraries
+
+
+### StyleGuide
+
+
+### Design Pattern
+
+
+### Testing
+
+
+### Profiling
+
+
+### Deployment
+
+
+### Useful
+
