@@ -3,6 +3,9 @@
 * https://www.playframework.com/
 * http://spray.io/
 * http://akka.io/
+* https://github.com/spray
+* https://github.com/typesafehub
+* https://twitter.github.io/scala_school
 
 
 ### Note
