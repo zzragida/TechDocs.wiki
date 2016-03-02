@@ -49,7 +49,10 @@
 
 
 ### Testing
-
+* ScalaTest
+* ScalaCheck
+* JUnit
+* TestNG
 
 ### Profiling
 
